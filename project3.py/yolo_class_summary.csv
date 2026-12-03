@@ -1,0 +1,4 @@
+Object Class,Detection Count,Average Confidence
+person,4,0.711
+cat,1,0.889
+umbrella,1,0.428

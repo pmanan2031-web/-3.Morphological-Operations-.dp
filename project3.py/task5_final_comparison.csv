@@ -1,0 +1,6 @@
+Technique,Type,What It Detects,Lighting Robustness,Approx. FPS,Best Use Case
+Morphological Operations,Classical,Noise and object boundaries,Low,Not benchmarked,Noise removal
+Bitwise Operations,Classical,Masked image regions,Low,Not benchmarked,Image masking
+Image Histograms,Classical,Pixel intensity distribution,Low,Not benchmarked,Image quality analysis
+YuNet Face Detector,Deep Learning,Human Faces,Moderate,11.4,Face detection
+YOLOv8 Object Detector,Deep Learning,80 COCO Object Classes,Moderate,2.98,General object detection

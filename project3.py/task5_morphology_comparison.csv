@@ -1,0 +1,3 @@
+Condition,Face Count,Object Count
+Without Pre-cleaning,1,1
+With Morphological Opening,1,2

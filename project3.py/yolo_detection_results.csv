@@ -1,0 +1,7 @@
+Image,Object,Confidence,X1,Y1,X2,Y2
+baboon.jpg,person,0.445,47,22,508,496
+basketball1.png,person,0.887,33,81,164,480
+basketball1.png,person,0.823,436,23,639,470
+cat.10.jpg,cat,0.889,2,41,483,498
+lena.jpg,person,0.69,42,114,418,510
+lena.jpg,umbrella,0.428,43,40,500,510

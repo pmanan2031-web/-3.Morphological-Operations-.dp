@@ -1,0 +1,4 @@
+Pipeline,Frames,Time (Seconds),Average FPS
+YuNet Face Detection,100,8.77,11.4
+YOLOv8 Object Detection,100,33.54,2.98
+Combined Pipeline,100,31.67,3.16
