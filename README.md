@@ -2,11 +2,14 @@
 
 ### From Pixels to Intelligence — Image Processing, Face Detection & Object Recognition
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/YOLOv8-Object%20Detection-8A2BE2?style=for-the-badge](https://img.shields.io/badge/YOLOv8-Object%20Detection-8A2BE2?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/YuNet-Face%20Detection-orange?style=for-the-badge](https://img.shields.io/badge/YuNet-Face%20Detection-orange?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Project-Completed-2E8B57?style=for-the-badge](https://img.shields.io/badge/Project-Completed-2E8B57?style=for-the-badge)"/> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/YOLOv8-Object%20Detection-8A2BE2?style=for-the-badge](https://img.shields.io/badge/YOLOv8-Object%20Detection-8A2BE2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/YuNet-Face%20Detection-orange?style=for-the-badge](https://img.shields.io/badge/YuNet-Face%20Detection-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Project-Completed-2E8B57?style=for-the-badge](https://img.shields.io/badge/Project-Completed-2E8B57?style=for-the-badge)" /> \</p>
 
 \<p align="center">   \<b>A hands-on Computer Vision project exploring image processing, facial analysis, object detection, and real-time detection pipelines.\</b> \</p>
 
 ---
+
+## 🚀 Project Overview
+
 
 ## 🚀 Project Overview
 
