@@ -1,308 +1,402 @@
-# 👁️ Computer Vision – Image Processing, Face & Object Detection
+# 👁️ COMPUTER VISION LAB
 
-\<p align="center">   \<b>A Complete Computer Vision Project using Python, OpenCV, YuNet & YOLOv8\</b> \</p>
+### From Pixels to Intelligence — Image Processing, Face Detection & Object Recognition
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.13-blue?logo=python](https://img.shields.io/badge/Python-3.13-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/OpenCV-Image%20Processing-green?logo=opencv](https://img.shields.io/badge/OpenCV-Image%20Processing-green?logo=opencv)" />   \<img src="[https://img.shields.io/badge/YOLOv8-Object%20Detection-purple](https://img.shields.io/badge/YOLOv8-Object%20Detection-purple)" />   \<img src="[https://img.shields.io/badge/YuNet-Face%20Detection-orange](https://img.shields.io/badge/YuNet-Face%20Detection-orange)" />   \<img src="[https://img.shields.io/badge/Status-Completed-success](https://img.shields.io/badge/Status-Completed-success)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge\&logo=opencv\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/YOLOv8-Object%20Detection-8A2BE2?style=for-the-badge](https://img.shields.io/badge/YOLOv8-Object%20Detection-8A2BE2?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/YuNet-Face%20Detection-orange?style=for-the-badge](https://img.shields.io/badge/YuNet-Face%20Detection-orange?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Project-Completed-2E8B57?style=for-the-badge](https://img.shields.io/badge/Project-Completed-2E8B57?style=for-the-badge)"/> \</p>
 
----
-
-## 📌 About The Project
-
-This project is a practical implementation of **Computer Vision and Image Processing** techniques using Python.
-
-It explores how computers process digital images, identify visual patterns, detect human faces, and recognize multiple objects in images and real-time webcam streams.
-
-The project is organized into five tasks, starting with basic image processing and progressing towards an integrated face and object detection system.
-
-The main goal is to understand computer vision concepts through practical implementation, visualization, and performance comparison.
-
-## 📑 Table of Contents
-
-- [Project Objectives](#-project-objectives)
-- [Technologies Used](#-technologies-used)
-- [Project Tasks](#-project-tasks)
-- [Project Workflow](#-project-workflow)
-- [Dataset and Images](#-dataset-and-images)
-- [Installation](#-installation-and-setup)
-- [How to Run](#-how-to-run)
-- [Results and Outputs](#-results-and-outputs)
-- [Learning Outcomes](#-learning-outcomes)
-- [Future Improvements](#-future-improvements)
-- [Author](#-author)
+\<p align="center">   \<b>A hands-on Computer Vision project exploring image processing, facial analysis, object detection, and real-time detection pipelines.\</b> \</p>
 
 ---
 
-## 🎯 Project Objectives
+## 🚀 Project Overview
 
-- Understand digital image processing techniques.
-- Perform grayscale conversion and image thresholding.
-- Apply morphological operations to images.
-- Implement image masking and bitwise operations.
-- Analyze grayscale and RGB color histograms.
-- Detect human faces using the YuNet model.
-- Detect multiple objects using YOLOv8.
-- Build an integrated face and object detection pipeline.
-- Compare model performance using FPS benchmarking.
+**Computer Vision Lab** is a practical implementation of image processing and deep learning-based visual recognition using Python.
 
-## 🛠️ Technologies Used
+The project transforms raw images into meaningful visual information through image enhancement, morphological operations, bitwise manipulation, face detection, and object recognition.
 
-| Technology       | Application                              |
-| ---------------- | ---------------------------------------- |
-| Python           | Core programming language                |
-| OpenCV           | Image processing and computer vision     |
-| NumPy            | Numerical computing and array operations |
-| Matplotlib       | Image visualization and graphs           |
-| Pandas           | Result analysis and CSV handling         |
-| YuNet            | Face detection                           |
-| YOLOv8           | Object detection                         |
-| ONNX             | Deep learning model format               |
-| Jupyter Notebook | Development environment                  |
+It combines two powerful detection models:
+
+- **YuNet** – For human face detection and facial landmark identification.
+- **YOLOv8** – For detecting and classifying multiple objects.
+
+The final task integrates both models into a unified pipeline and evaluates their performance through FPS benchmarking.
+
+> **Project Journey:** Image Processing → Image Analysis → Face Detection → Object Detection → Integrated Computer Vision
 
 ---
 
-## 🚀 Project Tasks
+## 🎬 Project Highlights
 
-### 🔹 Task 1 – Image Processing & Morphological Operations
-
-This task focuses on fundamental image processing techniques.
-
-**Concepts implemented:**
-
-- Image loading and visualization
-- Grayscale image conversion
-- Binary thresholding
-- Erosion
-- Dilation
-- Opening
-- Closing
-- Kernel shape and size comparison
-- Salt-and-pepper noise analysis
-
-**Objective:** Understand how image transformations and morphological operations affect image structure and remove noise.
-
-### 🔹 Task 2 – Bitwise Operations & Image Histograms
-
-This task explores logical operations on images and image intensity distribution.
-
-**Concepts implemented:**
-
-- Bitwise AND
-- Bitwise OR
-- Bitwise XOR
-- Bitwise NOT
-- Image masking and overlay
-- Grayscale histogram
-- RGB color channel histograms
-- Brightness adjustment
-- Contrast adjustment
-
-**Objective:** Understand image masking, pixel-level operations, and image intensity analysis.
-
-### 🔹 Task 3 – Face Detection Using YuNet
-
-This task implements face detection using the pretrained YuNet deep learning model.
-
-**Concepts implemented:**
-
-- YuNet model loading
-- Face detection in static images
-- Face bounding boxes
-- Facial landmark detection
-- Confidence score visualization
-- Confidence threshold comparison
-- Real-time webcam face detection
-- FPS calculation
-- Face blurring for privacy
-
-**Objective:** Detect human faces and facial landmarks in images and webcam streams.
-
-### 🔹 Task 4 – Object Detection Using YOLOv8
-
-This task uses YOLOv8 Nano for object detection.
-
-**Concepts implemented:**
-
-- YOLOv8 model loading
-- Object detection in images
-- Bounding box visualization
-- Object class identification
-- Confidence score calculation
-- Real-time webcam object detection
-- Confidence and IoU threshold comparison
-- Object detection summary
-- CSV result generation
-- Annotated video output
-
-**Objective:** Identify and locate multiple objects using a pretrained object detection model.
-
-### 🔹 Task 5 – Integrated Face & Object Detection Pipeline
-
-This is the final integrated task, combining face detection and object detection.
-
-**Concepts implemented:**
-
-- Integration of YuNet and YOLOv8
-- Combined face and object detection
-- Bounding box and landmark visualization
-- Frame collection for experiments
-- Morphological noise removal comparison
-- Detection performance benchmarking
-- FPS comparison of different pipelines
-- Final comparison tables and graphs
-- CSV report generation
-
-**Objective:** Build and evaluate a combined computer vision pipeline using two different detection models.
+| Feature                     | Description                                   |
+| --------------------------- | --------------------------------------------- |
+| 🖼️ Image Processing        | Grayscale, thresholding and image enhancement |
+| 🧩 Morphological Operations | Erosion, dilation, opening and closing        |
+| 🎭 Bitwise Operations       | AND, OR, XOR and NOT                          |
+| 📊 Histogram Analysis       | Grayscale and RGB channel histograms          |
+| 👤 Face Detection           | YuNet face detection and landmarks            |
+| 🎯 Object Detection         | YOLOv8 object recognition                     |
+| ⚡ Integrated Pipeline       | Combined face and object detection            |
+| 📈 Performance Analysis     | FPS benchmarking and comparisons              |
 
 ---
 
-## 🔄 Project Workflow
+## 🧭 Project Navigation
+
+| Section                               | Details                 |
+| ------------------------------------- | ----------------------- |
+| [Overview](#-project-overview)        | Project introduction    |
+| [Tech Stack](#-technology-stack)      | Tools and libraries     |
+| [Architecture](#-system-architecture) | Complete workflow       |
+| [Tasks](#-project-modules)            | Five implemented tasks  |
+| [Dataset](#-images-and-models)        | Input images and models |
+| [Installation](#-installation--setup) | Environment setup       |
+| [Results](#-results--performance)     | Outputs and evaluation  |
+| [Future Scope](#-future-enhancements) | Planned improvements    |
+
+---
+
+## 🛠️ Technology Stack
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,opencv,vscode,github](https://skillicons.dev/icons?i=python,opencv,vscode,github)" /> \</p>
+
+| Category            | Technologies              |
+| ------------------- | ------------------------- |
+| Programming         | Python 3.13               |
+| Image Processing    | OpenCV                    |
+| Numerical Computing | NumPy                     |
+| Visualization       | Matplotlib                |
+| Data Analysis       | Pandas                    |
+| Face Detection      | YuNet                     |
+| Object Detection    | YOLOv8 Nano               |
+| Model Format        | ONNX                      |
+| Development         | Jupyter Notebook, VS Code |
+
+---
+
+## 🏗️ System Architecture
+
+The project follows a modular computer vision workflow.
 
 ```text
-             INPUT IMAGES / WEBCAM
-                      |
-                      ▼
-              IMAGE PROCESSING
-                      |
-                      ▼
-             MORPHOLOGICAL OPS
-                      |
-                      ▼
-             BITWISE OPERATIONS
-                      |
-                      ▼
-               FACE DETECTION
-                  (YuNet)
-                      |
-                      ▼
-              OBJECT DETECTION
-                 (YOLOv8)
-                      |
-                      ▼
-             INTEGRATED PIPELINE
-                      |
-                      ▼
-             PERFORMANCE ANALYSIS
-                      |
-                      ▼
-             RESULTS & VISUALIZATION
+                 INPUT IMAGE / WEBCAM
+                          |
+                          ▼
+                 IMAGE PREPROCESSING
+                          |
+                          ▼
+              IMAGE PROCESSING MODULE
+                          |
+                ┌─────────┴─────────┐
+                ▼                   ▼
+          MORPHOLOGY          BITWISE OPS
+                |                   |
+                └─────────┬─────────┘
+                          |
+                          ▼
+                 DETECTION MODULES
+                          |
+                 ┌────────┴────────┐
+                 ▼                 ▼
+             YUNET              YOLOv8
+          FACE DETECTION     OBJECT DETECTION
+                 |                 |
+                 └────────┬────────┘
+                          |
+                          ▼
+                INTEGRATED PIPELINE
+                          |
+                          ▼
+                PERFORMANCE ANALYSIS
+                          |
+                          ▼
+                  FINAL OUTPUTS
 ```
 
 ---
 
-## 🖼️ Dataset and Images
+## 📚 Project Modules
 
-The project uses sample images for testing and experimentation.
+### 01 | Image Processing & Morphological Analysis
 
-| Image             | Purpose                              |
-| ----------------- | ------------------------------------ |
-| `lena.jpg`        | Image processing and face detection  |
-| `baboon.jpg`      | Image processing experiments         |
-| `basketball1.png` | Object detection experiments         |
-| `cat.10.jpg`      | Object detection experiments         |
-| `p.jpg`           | Image and face detection experiments |
+\<kbd>OpenCV\</kbd> \<kbd>NumPy\</kbd> \<kbd>Matplotlib\</kbd>
 
-Images are loaded from the project directory or the `data/images/` folder.
+**Core Implementation**
 
-**Models:**
+- Image loading and visualization
+- Grayscale conversion
+- Binary thresholding
+- Erosion and dilation
+- Opening and closing
+- Kernel shape and size comparison
+- Salt-and-pepper noise analysis
 
-- YuNet: `face_detection_yunet_2023mar.onnx`
-- YOLOv8: `yolov8n.pt`
+**What this module demonstrates:** How digital images can be transformed, enhanced, and cleaned using morphological techniques.
 
 ---
 
-## ⚙️ Installation and Setup
+### 02 | Bitwise Operations & Image Analytics
 
-### 1. Clone the Repository
+\<kbd>OpenCV\</kbd> \<kbd>NumPy\</kbd> \<kbd>Matplotlib\</kbd>
+
+**Core Implementation**
+
+- Bitwise AND, OR, XOR and NOT
+- Image masking and overlay
+- Grayscale histogram
+- RGB channel histograms
+- Brightness adjustment
+- Contrast enhancement
+
+**What this module demonstrates:** Pixel-level image manipulation and statistical analysis of image intensity.
+
+---
+
+### 03 | Face Detection Engine – YuNet
+
+\<kbd>YuNet\</kbd> \<kbd>OpenCV\</kbd> \<kbd>ONNX\</kbd>
+
+**Core Implementation**
+
+- Pretrained YuNet model loading
+- Static image face detection
+- Face bounding box visualization
+- Five facial landmark detection
+- Confidence score analysis
+- Confidence threshold comparison
+- Real-time webcam detection
+- FPS calculation
+- Face blurring for privacy
+
+**What this module demonstrates:** Detecting human faces and facial landmarks using a pretrained deep learning model.
+
+---
+
+### 04 | Object Detection Engine – YOLOv8
+
+\<kbd>YOLOv8\</kbd> \<kbd>Ultralytics\</kbd> \<kbd>OpenCV\</kbd>
+
+**Core Implementation**
+
+- YOLOv8 Nano model loading
+- Static image object detection
+- Object classification
+- Bounding box visualization
+- Confidence score analysis
+- Real-time webcam detection
+- IoU and confidence threshold comparison
+- Per-class detection summary
+- CSV result generation
+- Annotated video output
+
+**What this module demonstrates:** Identifying and localizing multiple objects in images and video streams.
+
+---
+
+### 05 | Integrated Computer Vision Pipeline
+
+\<kbd>YuNet\</kbd> \<kbd>YOLOv8\</kbd> \<kbd>OpenCV\</kbd>
+
+**Core Implementation**
+
+- Integration of face and object detection
+- Combined bounding box visualization
+- Frame collection for experiments
+- Morphological pre-cleaning
+- Noise removal comparison
+- FPS benchmarking
+- Individual vs combined model comparison
+- Final performance analysis
+- CSV and graph generation
+
+**What this module demonstrates:** Combining different computer vision models into one detection system and evaluating their computational performance.
+
+---
+
+## 🖼️ Images and Models
+
+### Input Images
+
+The project uses the following sample images:
+
+| Image             | Application                         |
+| ----------------- | ----------------------------------- |
+| `lena.jpg`        | Face detection and image processing |
+| `baboon.jpg`      | Image processing experiments        |
+| `basketball1.png` | Object detection                    |
+| `cat.10.jpg`      | Object detection                    |
+| `p.jpg`           | Image and face detection            |
+
+### Pretrained Models
+
+| Model                               | Purpose          |
+| ----------------------------------- | ---------------- |
+| `face_detection_yunet_2023mar.onnx` | Face detection   |
+| `yolov8n.pt`                        | Object detection |
+
+---
+
+## 📊 Results & Performance
+
+The project generates visual outputs and experimental results across all five modules.
+
+| Module | Output                                              |
+| ------ | --------------------------------------------------- |
+| Task 1 | Grayscale, threshold and morphological images       |
+| Task 2 | Bitwise outputs and histograms                      |
+| Task 3 | Face bounding boxes and facial landmarks            |
+| Task 4 | Object labels, bounding boxes and confidence scores |
+| Task 5 | Combined detection and FPS comparisons              |
+
+### Performance Evaluation
+
+The final integrated module evaluates:
+
+- YuNet-only detection performance
+- YOLOv8-only detection performance
+- Combined detection pipeline performance
+- Morphological pre-cleaning comparison
+
+FPS values depend on the system hardware, image resolution, and model execution environment.
+
+---
+
+## 📸 Project Showcase
+
+Add your actual output screenshots and detection results here.
+
+| Image Processing                                   | Face Detection                                 |
+| -------------------------------------------------- | ---------------------------------------------- |
+| `![Image Processing](assets/image_processing.png)` | `![Face Detection](assets/face_detection.png)` |
+
+| Object Detection                                   | Integrated Pipeline                                    |
+| -------------------------------------------------- | ------------------------------------------------------ |
+| `![Object Detection](assets/object_detection.png)` | `![Combined Detection](assets/combined_detection.png)` |
+
+### 🎥 Detection Demo
+
+If you have a recorded demo, add its GIF here:
+
+```markdown
+![Computer Vision Demo](assets/computer_vision_demo.gif)
+```
+
+*Replace these example image paths with your actual screenshots or GIF.*
+
+---
+
+## 📁 Repository Structure
+
+```text
+COMPUTER-VISION-PROJECT/
+│
+├── main.ipynb
+│
+├── data/
+│   ├── images/
+│   │   ├── lena.jpg
+│   │   ├── baboon.jpg
+│   │   ├── basketball1.png
+│   │   ├── cat.10.jpg
+│   │   └── p.jpg
+│   │
+│   └── models/
+│       └── face_detection_yunet_2023mar.onnx
+│
+├── assets/
+│   ├── image_processing.png
+│   ├── face_detection.png
+│   ├── object_detection.png
+│   ├── combined_detection.png
+│   └── computer_vision_demo.gif
+│
+├── task5_fps_results.csv
+├── task5_final_comparison.csv
+├── task5_morphology_comparison.csv
+│
+└── README.md
+```
+
+*The structure above is a suggested presentation layout. Keep only files and folders that actually exist in your repository.*
+
+---
+
+## ⚙️ Installation & Setup
+
+### Step 1 – Clone Repository
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
 ```
 
-### 2. Navigate to the Project Folder
+### Step 2 – Navigate to Project
 
 ```bash
 cd YOUR_PROJECT_FOLDER
 ```
 
-### 3. Install Required Libraries
+### Step 3 – Install Dependencies
 
 ```bash
-pip install numpy pandas matplotlib opencv-python ultralytics
+pip install numpy pandas matplotlib opencv-python ultralytics notebook
 ```
 
-### 4. Install Jupyter Notebook
-
-```bash
-pip install notebook
-```
-
-### 5. Launch Jupyter Notebook
+### Step 4 – Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-Open `main.ipynb` in Jupyter Notebook.
+### Step 5 – Execute Project
 
-The YOLOv8 weights can be downloaded automatically by Ultralytics when the model is loaded. Make sure the YuNet ONNX model is available at the path expected by the notebook.
+Open `main.ipynb` and execute the cells in sequence from Task 1 to Task 5.
 
----
+**Requirements:**
 
-## ▶️ How to Run
-
-1. Clone or download the project repository.
-2. Install the required Python libraries.
-3. Place the sample images in the expected image folder.
-4. Open `main.ipynb`.
-5. Execute the notebook cells in order, from Task 1 to Task 5.
-6. Allow the models to load or download their required weights.
-7. Check the generated visualizations, detection results, and performance comparisons.
-
-**Note:** Webcam-based tasks require a working webcam and a compatible OpenCV display environment. Static-image experiments can be run separately.
+- Python environment with required libraries.
+- Input images available in the expected folder.
+- YuNet ONNX model available at the notebook's configured path.
+- Webcam access for real-time webcam experiments.
 
 ---
 
-## 📊 Results and Outputs
+## 📦 Generated Reports
 
-The project produces visual and analytical outputs, including:
+Depending on the executed notebook cells, the project may generate:
 
-| Task   | Expected Output                                           |
-| ------ | --------------------------------------------------------- |
-| Task 1 | Grayscale, binary and morphological images                |
-| Task 2 | Bitwise results, histograms and adjusted images           |
-| Task 3 | Face bounding boxes and facial landmarks                  |
-| Task 4 | Object bounding boxes, labels and confidence scores       |
-| Task 5 | Combined detections, FPS benchmarks and comparison graphs |
-
-Additional outputs may include CSV reports and annotated webcam videos, depending on the executed notebook cells.
-
----
-
-## 🧠 Learning Outcomes
-
-Through this project, I gained practical experience in:
-
-- Image processing fundamentals using OpenCV.
-- Morphological transformations and noise reduction.
-- Pixel-level image manipulation.
-- Histogram analysis and image enhancement.
-- Face detection using YuNet.
-- Object detection using YOLOv8.
-- Integrating multiple computer vision models.
-- Real-time webcam-based detection.
-- Model performance evaluation using FPS.
-- Visualizing and exporting experimental results.
+| File                              | Description                  |
+| --------------------------------- | ---------------------------- |
+| `yolo_detection_results.csv`      | Object detection records     |
+| `yolo_class_summary.csv`          | Class-wise detection summary |
+| `task5_fps_results.csv`           | Model FPS benchmark          |
+| `task5_final_comparison.csv`      | Final performance comparison |
+| `task5_morphology_comparison.csv` | Morphological comparison     |
+| `yolo_webcam_output.mp4`          | Annotated webcam video       |
 
 ---
 
-## 🔮 Future Improvements
+## 💡 Key Learnings
 
-- Implement object tracking using DeepSORT.
-- Add more advanced face detection models.
-- Improve detection under different lighting conditions.
-- Build a real-time monitoring dashboard.
-- Optimize inference speed.
-- Deploy the application using Streamlit.
+- Understanding image processing fundamentals.
+- Implementing morphological transformations.
+- Applying bitwise image operations.
+- Analyzing image histograms.
+- Using YuNet for face detection.
+- Applying YOLOv8 for object recognition.
+- Integrating multiple pretrained models.
+- Working with real-time webcam detection.
+- Evaluating computer vision performance using FPS.
+
+---
+
+## 🔮 Future Enhancements
+
+- Object tracking using DeepSORT.
+- Face recognition integration.
+- Advanced image segmentation.
+- Real-time detection dashboard.
+- GPU-based inference optimization.
+- Streamlit-based deployment.
+- Model comparison with additional architectures.
 
 ---
 
@@ -310,18 +404,18 @@ Through this project, I gained practical experience in:
 
 ### Manan Patel
 
-Aspiring Data Scientist | Machine Learning & Deep Learning Enthusiast
+**Aspiring Data Scientist | Machine Learning | Deep Learning | Computer Vision**
 
 \<p>
 &#x20; \<a href="[https://github.com/pmanan2031-web](https://github.com/pmanan2031-web)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-pmanan2031--web-black?logo=github](https://img.shields.io/badge/GitHub-pmanan2031--web-black?logo=github)" />
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge\&logo=github)"/>
 &#x20; \</a>
 \</p>
-
-**Project Domain:** Computer Vision | Image Processing | Deep Learning | Face Detection | Object Detection
 
 ---
 
 \<p align="center">
-&#x20; ⭐ If you find this project useful, don't forget to star the repository!
+&#x20; \<b>Built with Python, OpenCV and Deep Learning.\</b>
+&#x20; \<br/>
+&#x20; ⭐ If you like this project, consider giving it a star!
 \</p>
